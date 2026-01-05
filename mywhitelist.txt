@@ -198,3 +198,4 @@ api.twitter.com
 mobile.twitter.com
 appboy-images.com
 rest.iad-03.braze.com
+video-stats.l.google.com
